@@ -1,318 +1,498 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Mesa Bolívar | Venezuela</title>
+<title>Ever After Cakes | Wedding Cake Studio</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5e3c8;
-            color: #633817;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        /* HEADER */
+html {
+    scroll-behavior: smooth;
+}
 
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 25px 5%;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
+body {
+    background: #faf8f4;
+    color: #51483e;
+    font-family: 'Montserrat', sans-serif;
+}
 
-        .logo {
-            font-family: Georgia, serif;
-            font-size: 38px;
-            font-weight: bold;
-            font-style: italic;
-            color: #633817;
-        }
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
 
-        .logo span {
-            display: block;
-            font-size: 17px;
-            text-align: center;
-            font-style: normal;
-        }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #faf8f4;
+}
 
-        nav {
-            display: flex;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
+.logo {
+    font-size: 27px;
+    letter-spacing: 2px;
+    color: #8e7359;
+}
 
-        nav a {
-            text-decoration: none;
-            color: #633817;
-            font-weight: bold;
-            padding: 12px 22px;
-            border-radius: 30px;
-            transition: 0.3s;
-        }
+nav a {
+    text-decoration: none;
+    color: #51483e;
+    margin-left: 28px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
 
-        nav a:hover {
-            background: #633817;
-            color: white;
-        }
+nav a:hover {
+    color: #b99a72;
+}
 
-        /* HERO SECTION */
+.hero {
+    min-height: 690px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background:
+    linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.25)),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1800")
+    center/cover;
+}
 
-        .hero {
-            margin: 10px 3%;
-            height: 340px;
-            border-radius: 18px;
-            background:
-                linear-gradient(rgba(0,0,0,0.15),
-                rgba(0,0,0,0.15)),
-                url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b")
-                center 50% / cover;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            color: white;
-        }
+.hero-content {
+    max-width: 750px;
+    padding: 30px;
+}
 
-        .hero h1 {
-            font-family: Georgia, serif;
-            font-size: 55px;
-            text-shadow: 2px 2px 8px #333;
-        }
+.hero h1 {
+    font-size: clamp(45px, 7vw, 76px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
 
-        .hero p {
-            font-size: 20px;
-            margin-top: 12px;
-            text-shadow: 2px 2px 5px #333;
-        }
+.hero p {
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+}
 
-        /* LOCATION SECTION */
+.btn {
+    display: inline-block;
+    padding: 17px 35px;
+    background: #b39a7b;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: .3s;
+}
 
-        .location {
-            padding: 45px 7%;
-            text-align: center;
-        }
+.btn:hover {
+    background: #8e7359;
+}
 
-        .location h2 {
-            font-size: 36px;
-            margin-bottom: 12px;
-        }
+section {
+    padding: 100px 9%;
+    text-align: center;
+}
 
-        .location p {
-            font-size: 19px;
-            margin-bottom: 25px;
-            line-height: 1.6;
-        }
+.eyebrow {
+    color: #ad9272;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
 
-        .map-container {
-            width: 100%;
-            max-width: 1100px;
-            margin: auto;
-            overflow: hidden;
-            border-radius: 18px;
-            box-shadow: 0 5px 15px rgba(70, 40, 15, 0.2);
-        }
+.section-title {
+    font-size: 43px;
+    margin-bottom: 20px;
+}
 
-        iframe {
-            width: 100%;
-            height: 430px;
-            border: 0;
-            display: block;
-        }
+.intro {
+    max-width: 650px;
+    margin: 0 auto 55px;
+    font-size: 14px;
+    line-height: 2;
+    color: #81766b;
+}
 
-        /* MAP BUTTON */
+/* CAKE GALLERY */
 
-        .map-button {
-            display: inline-block;
-            margin-top: 25px;
-            padding: 16px 30px;
-            background: #633817;
-            color: white;
-            text-decoration: none;
-            border-radius: 30px;
-            font-size: 17px;
-            font-weight: bold;
-            transition: 0.3s;
-        }
+.gallery {
+    background: #f0ebe3;
+}
 
-        .map-button:hover {
-            background: #8b572d;
-            transform: translateY(-3px);
-        }
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
 
-        /* FOOTER */
+.gallery-grid img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    transition: .4s;
+}
 
-        footer {
-            text-align: center;
-            padding: 35px 15px;
-            background: #e8c99f;
-            color: #633817;
-            margin-top: 35px;
-        }
+.gallery-grid img:hover {
+    transform: scale(1.02);
+}
 
-        footer h2 {
-            font-family: Georgia, serif;
-            font-style: italic;
-            font-size: 28px;
-        }
+/* FLAVORS */
 
-        footer p {
-            margin-top: 12px;
-        }
+.flavors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
 
-        /* MOBILE DESIGN */
+.flavor h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: #987b5c;
+}
 
-        @media (max-width: 700px) {
+.flavor p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #81766b;
+}
 
-            header {
-                justify-content: center;
-                text-align: center;
-            }
+/* PROCESS */
 
-            .logo {
-                font-size: 30px;
-            }
+.process {
+    background: #f0ebe3;
+}
 
-            nav {
-                justify-content: center;
-                gap: 5px;
-            }
+.steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
 
-            nav a {
-                padding: 9px 12px;
-                font-size: 14px;
-            }
+.step-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #b39a7b;
+    margin-bottom: 15px;
+}
 
-            .hero {
-                height: 250px;
-            }
+.step h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
 
-            .hero h1 {
-                font-size: 36px;
-            }
+.step p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #81766b;
+}
 
-            .hero p {
-                font-size: 16px;
-            }
+/* BOOKING */
 
-            .location h2 {
-                font-size: 27px;
-            }
+.booking {
+    background: #655649;
+    color: white;
+}
 
-            .location p {
-                font-size: 16px;
-            }
+.booking .intro {
+    color: #eee5dc;
+}
 
-            iframe {
-                height: 330px;
-            }
-        }
+.booking .section-title {
+    color: white;
+}
 
-    </style>
+.booking .btn {
+    background: #d1b99b;
+    color: #493c32;
+}
+
+/* FOOTER */
+
+footer {
+    background: #332b25;
+    color: #e9dfd3;
+    text-align: center;
+    padding: 35px 15px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+@media(max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .gallery-grid,
+    .flavors-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid img {
+        height: 350px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+}
+
+@media(max-width: 420px) {
+    .steps {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <!-- HEADER -->
+<header>
 
-    <header>
+    <div class="logo">Ever After Cakes</div>
 
-        <div class="logo">
-            Mesa Bolívar
-            <span>Venezuela</span>
-        </div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#flavors">Flavors</a>
+        <a href="#process">Our Process</a>
+        <a href="#booking">Inquiries</a>
+    </nav>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#location">Location</a>
-            <a href="#gallery">Gallery</a>
-            <a href="#contact">Contact</a>
-        </nav>
+</header>
 
-    </header>
+<!-- HERO -->
 
+<div class="hero" id="home">
 
-    <!-- HERO -->
+    <div class="hero-content">
 
-    <section class="hero" id="home">
+        <p>Luxury Wedding Cake Studio</p>
 
-        <div>
-            <h1>Mesa Bolívar</h1>
-            <p>A beautiful place in the Venezuelan Andes</p>
-        </div>
+        <h1>Made for Your Forever.</h1>
 
-    </section>
-
-
-    <!-- LOCATION AND MAP -->
-
-    <section class="location" id="location">
-
-        <h2>📍 Find Mesa Bolívar</h2>
-
-        <p>
-            Municipio Antonio Pinto Salinas,
-            Estado Mérida, Venezuela.
-        </p>
-
-        <div class="map-container">
-
-            <iframe
-                src="https://maps.google.com/maps?q=Mesa%20Bolivar%2C%20Merida%2C%20Venezuela&output=embed"
-                loading="lazy"
-                allowfullscreen>
-            </iframe>
-
-        </div>
-
-        <a
-            class="map-button"
-            href="https://www.google.com/maps/search/?api=1&query=Mesa+Bolivar+Merida+Venezuela"
-            target="_blank">
-
-            📍 Open in Google Maps
-
+        <a href="#booking" class="btn">
+            Begin Your Story
         </a>
 
-    </section>
+    </div>
 
+</div>
 
-    <!-- GALLERY PLACEHOLDER -->
+<!-- INTRODUCTION -->
 
-    <section class="location" id="gallery">
+<section>
 
-        <h2>Discover Our Home</h2>
+    <p class="eyebrow">A Sweet Beginning</p>
 
-        <p>
-            Explore the beauty, nature and traditions
-            of Mesa Bolívar.
-        </p>
+    <h2 class="section-title">
+        Your Love Story, Our Inspiration.
+    </h2>
 
-    </section>
+    <p class="intro">
+        Every love story is unique, and your wedding cake
+        should be too. We create elegant, handcrafted
+        wedding cakes designed to make your celebration
+        unforgettable.
+    </p>
 
+</section>
 
-    <!-- FOOTER -->
+<!-- GALLERY -->
 
-    <footer id="contact">
+<section class="gallery" id="gallery">
 
-        <h2>Our Home, Our Roots</h2>
+    <p class="eyebrow">Our Portfolio</p>
 
-        <p>Mesa Bolívar, Mérida, Venezuela</p>
+    <h2 class="section-title">
+        The Art of Wedding Cakes
+    </h2>
 
-        <p>© 2026 Mesa Bolívar. All rights reserved.</p>
+    <p class="intro">
+        Thoughtfully designed. Beautifully crafted.
+        Made to be remembered.
+    </p>
 
-    </footer>
+    <div class="gallery-grid">
+
+        <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?w=800"
+        alt="Elegant wedding cake">
+
+        <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?w=800"
+        alt="Wedding celebration">
+
+        <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800"
+        alt="Wedding reception cake">
+
+    </div>
+
+</section>
+
+<!-- FLAVORS -->
+
+<section id="flavors">
+
+    <p class="eyebrow">The Experience</p>
+
+    <h2 class="section-title">
+        A Taste to Remember
+    </h2>
+
+    <p class="intro">
+        From timeless classics to sophisticated
+        combinations, every cake is made with
+        carefully selected ingredients.
+    </p>
+
+    <div class="flavors-grid">
+
+        <div class="flavor">
+            <h3>Vanilla Elegance</h3>
+            <p>
+                Classic vanilla sponge with
+                silky vanilla buttercream.
+            </p>
+        </div>
+
+        <div class="flavor">
+            <h3>Chocolate Dream</h3>
+            <p>
+                Rich chocolate cake with
+                smooth chocolate ganache.
+            </p>
+        </div>
+
+        <div class="flavor">
+            <h3>Raspberry Romance</h3>
+            <p>
+                Delicate vanilla cake with
+                raspberry filling and buttercream.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section class="process" id="process">
+
+    <p class="eyebrow">From Inspiration to Celebration</p>
+
+    <h2 class="section-title">
+        How It Works
+    </h2>
+
+    <div class="steps">
+
+        <div class="step">
+            <div class="step-number">01</div>
+            <h3>Consultation</h3>
+            <p>
+                Tell us about your wedding,
+                vision, and inspiration.
+            </p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">02</div>
+            <h3>Design</h3>
+            <p>
+                We create a personalized
+                design for your special day.
+            </p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">03</div>
+            <h3>Creation</h3>
+            <p>
+                Your cake is handcrafted
+                with attention to every detail.
+            </p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">04</div>
+            <h3>Celebration</h3>
+            <p>
+                Your beautiful cake arrives
+                ready for your big day.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BOOKING -->
+
+<section class="booking" id="booking">
+
+    <p class="eyebrow">Let's Create Something Beautiful</p>
+
+    <h2 class="section-title">
+        Your Wedding Deserves Something Special.
+    </h2>
+
+    <p class="intro">
+        Tell us about your upcoming celebration.
+        We would love to be part of your special day.
+    </p>
+
+    <a class="btn"
+       href="mailto:hello@everaftercakes.com?subject=Wedding%20Cake%20Inquiry">
+       Request a Consultation
+    </a>
+
+</section>
+
+<footer>
+
+    EVER AFTER CAKES
+
+    <p style="margin-top:15px;">
+        Custom Wedding Cakes | Made With Love
+    </p>
+
+    <p style="margin-top:15px;">
+        © 2026 Ever After Cakes. All Rights Reserved.
+    </p>
+
+</footer>
 
 </body>
 </html>
